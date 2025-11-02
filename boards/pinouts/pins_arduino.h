@@ -52,4 +52,6 @@
 #include "elecrow-esp32-24B.h"
 #elif ARDUINO_M5STACK_TAB5
 #include "m5stack-tab5.h"
+#elif LILKA
+#include "lilka.h"
 #endif
